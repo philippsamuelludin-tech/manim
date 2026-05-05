@@ -1,0 +1,2 @@
+ManimGL [32mv1.7.2[0m
+0it [00:00, ?it/s]Banner.mp4                              : : 0it [00:00, ?it/s]                                                              [09:59:38 PM] INFO     File ready at /home/phil/Documents/manim-master/Media/banner/Banner.mp4           scene_file_writer.py:341
